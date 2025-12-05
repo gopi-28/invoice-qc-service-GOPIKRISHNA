@@ -1,0 +1,69 @@
+[
+  {
+    "invoice_number": "AUFNR34343",
+    "invoice_date": "22.05.2024",
+    "due_date": null,
+    "seller_name": "ABC Corporation",
+    "buyer_name": "Beispielname Unternehmen",
+    "currency": "EUR",
+    "net_total": 64.0,
+    "tax_amount": 12.16,
+    "gross_total": 76.16,
+    "line_items": [
+      {
+        "description": "Sterilisationsmittel",
+        "quantity": 4,
+        "unit_price": 16.0,
+        "line_total": 64.0
+      }
+    ]
+  },
+  {
+    "invoice_number": "AUFNR234953",
+    "invoice_date": "02.05.2022",
+    "due_date": null,
+    "seller_name": null,
+    "buyer_name": null,
+    "currency": "EUR",
+    "net_total": 216.0,
+    "tax_amount": 41.04,
+    "gross_total": 257.04,
+    "line_items": []
+  },
+  {
+    "invoice_number": "AUFNR34869",
+    "invoice_date": "28.05.2025",
+    "due_date": null,
+    "seller_name": null,
+    "buyer_name": null,
+    "currency": "EUR",
+    "net_total": 1080.0,
+    "tax_amount": 205.2,
+    "gross_total": 1285.2,
+    "line_items": []
+  },
+  {
+    "invoice_number": "AUFNR123456",
+    "invoice_date": "02.05.2022",
+    "due_date": null,
+    "seller_name": null,
+    "buyer_name": null,
+    "currency": "EUR",
+    "net_total": 216.0,
+    "tax_amount": 41.04,
+    "gross_total": 257.04,
+    "line_items": []
+  },
+  {
+    "invoice_number": "AUFNR89493",
+    "invoice_date": "18.08.2025",
+    "due_date": null,
+    "seller_name": null,
+    "buyer_name": null,
+    "currency": "EUR",
+    "net_total": 264.0,
+    "tax_amount": 50.16,
+    "gross_total": 314.16,
+    "line_items": []
+  }
+]
